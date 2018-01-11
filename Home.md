@@ -1,0 +1,2 @@
+Welcome to the sightseeingApp wiki!
+AIzaSyDS4XKTdBOxv2_qfZcPI_j8l7EphRHBANU
